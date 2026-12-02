@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexandr-chesnokov.github.io/vda-v-praktike-psihologa/sitemap.xml
