@@ -2,8 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://alexandr-chesnokov.github.io/vda-v-praktike-psihologa/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://alexandr-chesnokov.github.io/vda-v-praktike-psihologa/vda-v-praktike-psihologa-aleksandr-chesnokov.pdf</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandr-chesnokov.github.io/vda-v-praktike-psihologa/en/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://alexandr-chesnokov.github.io/vda-v-praktike-psihologa/en/adult-children-of-alcoholics-in-psychological-practice-alexander-chesnokov.pdf</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
